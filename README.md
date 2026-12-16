@@ -38,10 +38,12 @@ directory contains one sub-folder per class. See
 ### Model
 
 - **Primary:** `fastai` `vision_learner` fine-tuned on top of a
-  torchvision ResNet backbone (ResNet-50 for the confusion matrix reported
-  in the vendored README, `~0.98` validation accuracy). The serving code
-  loads a smaller **ResNet-34** artefact `result-resnet34.pkl` for a lower
-  memory footprint. A `result-resnet50.pkl` checkpoint is also included.
+  torchvision ResNet backbone. In my own training runs **ResNet-34 reached
+  ~85% accuracy and ResNet-50 ~88%** (the `~0.98` figure in the vendored
+  upstream README is the original Rootstrap author's result, not mine).
+  The serving code loads the smaller **ResNet-34** artefact
+  `result-resnet34.pkl` for a lower memory footprint; a
+  `result-resnet50.pkl` checkpoint is also included.
 - **Baseline #1:** `rootstrap-org/waste-classifier` on Hugging Face
   (`AutoModelForImageClassification`), invoked in
   `RootstrapOrgwasteClassifier.ipynb`.
@@ -110,7 +112,7 @@ Smart-recycling-and-sorting-system/
     ├── resnet-model.ipynb                          # training notebook
     ├── utils.py                                    # eval helpers
     ├── result-resnet34.pkl                         # serving checkpoint (small)
-    ├── result-resnet50.pkl                         # 98% acc checkpoint
+    ├── result-resnet50.pkl                         # ResNet-50 checkpoint (~88% acc)
     ├── classification_matrix_resnet50.png          # confusion matrix
     ├── aws.txt                                     # EC2 deploy notes
     ├── docker/
