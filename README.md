@@ -207,3 +207,10 @@ photos, and Streamlit / Docker serving stack.
 Repository is MIT (matching the upstream fastai project). Dataset images
 scraped via Bing are subject to their respective owners' rights and are
 intended for research / educational use only.
+
+## Presentation
+
+Project presentation (Group 4, 2024 summer upskilling program) is in [`presentation/`](presentation/):
+
+- `smart-recycling-system.pdf` / `.pptx` — slides (Traditional Chinese)
+- `classification-demo.mp4` — recorded demo of the classifier recognising waste types
